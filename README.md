@@ -58,7 +58,7 @@ Install Python Make sure you have Python 3.x installed on your system. You can v
 
 Clone the Repository
 
-git clone 
+git clone https://github.com/pulapakatharangini/Electric-vehicle-
 
 Navigate to the Project Directory cd Week1
 
